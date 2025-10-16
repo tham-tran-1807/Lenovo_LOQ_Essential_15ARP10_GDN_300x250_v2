@@ -1,0 +1,2 @@
+# Lenovo_LOQ_Essential_15ARP10_GDN_300x250_v2
+Lenovo_LOQ_Essential_15ARP10_GDN_300x250_v2
